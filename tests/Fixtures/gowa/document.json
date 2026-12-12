@@ -1,0 +1,23 @@
+{
+    "event": "message",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "id": "wamid.document",
+        "chat_id": "6281234567890@s.whatsapp.net",
+        "from": "6281234567890@s.whatsapp.net",
+        "sender_display_name": "Sari Staf",
+        "body": "Invoice sewa",
+        "timestamp": "1765000002",
+        "is_from_me": false,
+        "document": {
+            "path": "statics/media/invoice-sewa.pdf",
+            "caption": "Invoice sewa"
+        },
+        "media_info": {
+            "mime_type": "application/pdf",
+            "file_name": "invoice-sewa.pdf",
+            "file_length": 54321
+        }
+    }
+}

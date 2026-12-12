@@ -1,0 +1,13 @@
+{
+    "event": "message",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "id": "wamid.echo",
+        "chat_id": "6281234567890@s.whatsapp.net",
+        "from": "6289999999999@s.whatsapp.net",
+        "body": "halo",
+        "timestamp": "1765000007",
+        "is_from_me": true
+    }
+}

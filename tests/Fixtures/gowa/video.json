@@ -1,0 +1,22 @@
+{
+    "event": "message",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "id": "wamid.video",
+        "chat_id": "6281234567890@s.whatsapp.net",
+        "from": "6281234567890@s.whatsapp.net",
+        "sender_display_name": "Sari Staf",
+        "body": "Video kondisi unit",
+        "timestamp": "1765000010",
+        "is_from_me": false,
+        "video": {
+            "path": "statics/media/kondisi-unit.mp4"
+        },
+        "media_info": {
+            "mime_type": "video/mp4",
+            "file_name": "kondisi-unit.mp4",
+            "file_length": 7654321
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "event": "message",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "id": "wamid.group",
+        "chat_id": "120363012345678901@g.us",
+        "from": "6281234567890@s.whatsapp.net",
+        "sender_display_name": "Sari Staf",
+        "body": "halo grup",
+        "timestamp": "1765000008",
+        "is_from_me": false
+    }
+}

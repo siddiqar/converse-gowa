@@ -1,0 +1,15 @@
+{
+    "event": "message",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "id": "wamid.reply",
+        "chat_id": "6281234567890@s.whatsapp.net",
+        "from": "6281234567890@s.whatsapp.net",
+        "sender_display_name": "Sari Staf",
+        "body": "iya, setuju",
+        "replied_to_id": "wamid.quoted",
+        "timestamp": "1765000004",
+        "is_from_me": false
+    }
+}

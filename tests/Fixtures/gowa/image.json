@@ -1,0 +1,23 @@
+{
+    "event": "message",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "id": "wamid.image",
+        "chat_id": "6281234567890@s.whatsapp.net",
+        "from": "6281234567890@s.whatsapp.net",
+        "sender_display_name": "Sari Staf",
+        "body": "Bukti transfer",
+        "timestamp": "1765000001",
+        "is_from_me": false,
+        "image": {
+            "path": "statics/media/bukti-transfer.jpg",
+            "caption": "Bukti transfer"
+        },
+        "media_info": {
+            "mime_type": "image/jpeg",
+            "file_name": "bukti-transfer.jpg",
+            "file_length": 12345
+        }
+    }
+}

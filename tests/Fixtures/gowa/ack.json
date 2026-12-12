@@ -1,0 +1,13 @@
+{
+    "event": "message.ack",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "ids": [
+            "wamid.text"
+        ],
+        "receipt_type": "delivered",
+        "from": "6281234567890@s.whatsapp.net",
+        "timestamp": "1765000005"
+    }
+}

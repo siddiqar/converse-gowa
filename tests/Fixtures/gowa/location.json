@@ -1,0 +1,18 @@
+{
+    "event": "message",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "id": "wamid.location",
+        "chat_id": "6281234567890@s.whatsapp.net",
+        "from": "6281234567890@s.whatsapp.net",
+        "sender_display_name": "Sari Staf",
+        "timestamp": "1765000003",
+        "is_from_me": false,
+        "location": {
+            "degreesLatitude": -6.2,
+            "degreesLongitude": 106.816666,
+            "name": "Kantor Reken"
+        }
+    }
+}

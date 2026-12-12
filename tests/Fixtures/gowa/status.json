@@ -1,0 +1,14 @@
+{
+    "event": "message",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "id": "wamid.status",
+        "chat_id": "status@broadcast",
+        "from": "6281234567890@s.whatsapp.net",
+        "sender_display_name": "Sari Staf",
+        "body": "Promo hari ini",
+        "timestamp": "1765000006",
+        "is_from_me": false
+    }
+}

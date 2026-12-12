@@ -1,0 +1,22 @@
+{
+    "event": "message",
+    "device_id": "platform-assistant",
+    "session_id": "platform-assistant",
+    "payload": {
+        "id": "wamid.audio",
+        "chat_id": "6281234567890@s.whatsapp.net",
+        "from": "6281234567890@s.whatsapp.net",
+        "sender_display_name": "Sari Staf",
+        "timestamp": "1765000009",
+        "is_from_me": false,
+        "audio": {
+            "path": "statics/media/voice-note.ogg",
+            "ptt": true
+        },
+        "media_info": {
+            "mime_type": "audio/ogg",
+            "file_length": 9876,
+            "ptt": true
+        }
+    }
+}

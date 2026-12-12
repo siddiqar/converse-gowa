@@ -9,19 +9,6 @@ GOWA driver for Laravel Converse
 
 ## Installation
 
-This package is published as a private GitHub repository. Register it as a VCS repository, then require it:
-
-```json
-{
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "git@github.com:siddiqar/converse-gowa.git"
-        }
-    ]
-}
-```
-
 ```bash
 composer require siddiqar/converse-gowa
 ```
